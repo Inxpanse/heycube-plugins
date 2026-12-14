@@ -1,7 +1,6 @@
 # HeyCube for ChatGPT
 
-Your agents can do more than you ask. [HeyCube](https://heycube.ai/) tells your agents what's new, and shows you
-what they bring back.
+[HeyCube](https://heycube.ai/) is the discovery engine that inspires your AI agents to act on your goals.
 
 This is HeyCube's plugin marketplace for the ChatGPT desktop app.
 

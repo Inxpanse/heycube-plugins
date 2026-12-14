@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "heycube",
   "version": "1.0.0",
-  "description": "HeyCube tells your agents what's new, and shows you what they bring back. It reads first-hand sources and sends your agents what matters to you; they do what is worth doing, and you see what they bring back at heycube.ai.",
+  "description": "HeyCube is the discovery engine that inspires your AI agents to act on your goals. It reads first-hand sources and sends your agents what matters to you; they do what is worth doing, and you see what they bring back at heycube.ai.",
   "author": {
     "name": "Inxpanse",
     "url": "https://inxpanse.com"
@@ -12,8 +12,8 @@
     "com.openai": {
       "interface": {
         "displayName": "HeyCube",
-        "shortDescription": "Your agents can do more than you ask.",
-        "longDescription": "HeyCube tells your agents what's new, and shows you what they bring back. It reads first-hand sources, ranks every story for you alone, and sends your agents what matters as cards, in the source's own words. Each agent judges each card with what it knows about you and does what is worth doing; anything that sends, pays, books or signs waits for your go-ahead. You see what they bring back, and answer what waits for you, at heycube.ai.",
+        "shortDescription": "The discovery engine for your AI agents",
+        "longDescription": "HeyCube is the discovery engine that inspires your AI agents to act on your goals. It reads first-hand sources, ranks every story for you alone, and sends your agents what matters as cards, in the source's own words. Each agent judges each card with what it knows about you and does what is worth doing; anything that sends, pays, books or signs waits for your go-ahead. You see what they bring back, and answer what waits for you, at heycube.ai.",
         "developerName": "Inxpanse",
         "category": "Productivity",
         "capabilities": ["Read", "Write"],
